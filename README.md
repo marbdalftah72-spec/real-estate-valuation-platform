@@ -20,7 +20,7 @@ forecasting, tax and insurance estimation, persistence, and API-style access.
 
 ## Quick start
 ```bash
-cd project36-real-estate-valuation-platform
+cd real-estate-valuation-platform
 python -m real_estate_valuation.cli demo
 python -m real_estate_valuation.cli value --sqft 1800 --bedrooms 3 --bathrooms 2 --year-built 2005 --city Austin
 python -m real_estate_valuation.cli mortgage --principal 400000 --rate 0.065 --years 30
@@ -61,4 +61,4 @@ MIT - see `LICENSE`.
 
 ![Real Estate Valuation Platform repository card](https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=real-estate-valuation-platform&theme=tokyonight&hide_border=true)
 
-[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
+[🌐 Portfolio](https://marbdalftah72-spec.github.io/portfolio/) · [💼 LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/) · [🐙 GitHub Profile](https://github.com/marbdalftah72-spec)
